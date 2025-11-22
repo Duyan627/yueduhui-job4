@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>晨光阅读会 · Morning Reading Club</title>
+    <style>
+        .page {
+            display: inline-block;
+            background-color: #FFA54C;
+            box-shadow: 0 0 30px rgba(80, 58, 35, 0.25);
+            text-align: left;
+            max-width: 720px;
+            padding: 20px;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+        
+        /* 并集选择器 */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Arial', sans-serif;
+            color: #5a3921;
+        }
+        
+        /* ID选择器 */
+        p#intro {
+            font-weight: bold;
+            font-size: 1.2em;
+            color: #8B4513;
+            background-color: rgba(255, 255, 255, 0.7);
+            padding: 10px;
+            border-radius: 5px;
+        }
+        
+        /* 后代选择器 */
+        div table a {
+            text-decoration: none;
+            color: #8B4513;
+            font-weight: bold;
+        }
+        
+        /* 链接伪类 */
+        a:link {
+            color: #8B4513;
+        }
+        
+        a:visited {
+            color: #654321;
+        }
+        
+        a:hover {
+            color: #D2691E;
+            text-decoration: underline;
+        }
+        
+        a:active {
+            color: #A0522D;
+        }
+        
+        /* 带类名的链接 */
+        a.red {
+            color: #B22222;
+            font-weight: bold;
+        }
+        
+        a.blue {
+            color: #1E90FF;
+            font-weight: bold;
+        }
+        
+        /* 伪元素 */
+        p::first-letter {
+            font-size: 1.5em;
+            color: #8B4513;
+            font-weight: bold;
+        }
+        
+        div.notice::first-line {
+            font-weight: bold;
+            color: #8B4513;
+        }
+        
+        /* 表格样式 */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            background-color: rgba(255, 255, 255, 0.8);
+        }
+        
+        th, td {
+            border: 1px solid #8B4513;
+            padding: 10px;
+            text-align: left;
+        }
+        
+        th {
+            background-color: #D2691E;
+            color: white;
+        }
+        
+        /* 公告区样式 */
+        div.notice {
+            background-color: rgba(255, 255, 255, 0.7);
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        
+        /* 链接区样式 */
+        div.links {
+            text-align: center;
+            margin: 20px 0;
+        }
+        
+        div.links a {
+            margin: 0 15px;
+            padding: 8px 15px;
+            border-radius: 5px;
+            display: inline-block;
+        }
+        
+        body {
+            font-family: 'Microsoft YaHei', sans-serif;
+            background-color: #f5f5f5;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <!-- 顶部标题区 -->
+        <div>
+            <h1>晨光阅读会 · Morning Reading Club</h1>
+        </div>
+        
+        <!-- 活动介绍区 -->
+        <div>
+            <h2 id="intro">活动介绍</h2>
+            <p>清晨是一天中最美好的时光，当第一缕阳光洒向大地，万物苏醒，我们的晨光阅读会也在这宁静的时刻拉开帷幕。我们相信，在晨光中阅读，能让心灵得到滋养，为一天注入活力与智慧。</p>
+            <p>清晨的阅读是一种独特的体验。当城市还未完全苏醒，当鸟儿刚刚开始歌唱，我们聚在一起，沉浸在书海中。这种宁静而专注的氛围，让文字更加生动，让思想更加清晰。</p>
+            <p id="intro">重要提示：请参与者提前10分钟到场，自带水杯和喜欢的书籍。活动期间请保持安静，尊重他人的阅读体验。</p>
+        </div>
+        
+        <!-- 活动报名信息表格区 -->
+        <div>
+            <h3>已报名成员</h3>
+            <table>
+                <tr>
+                    <th>姓名</th>
+                    <th>年龄</th>
+                    <th>职业</th>
+                    <th>阅读偏好</th>
+                </tr>
+                <tr>
+                    <td>李明</td>
+                    <td>28</td>
+                    <td>教师</td>
+                    <td>文学经典</td>
+                </tr>
+                <tr>
+                    <td>张小雨</td>
+                    <td>25</td>
+                    <td>设计师</td>
+                    <td>艺术设计</td>
+                </tr>
+                <tr>
+                    <td>Emily Johnson</td>
+                    <td>30</td>
+                    <td>翻译</td>
+                    <td>英文原著</td>
+                </tr>
+            </table>
+        </div>
+        
+        <!-- 页面链接区 -->
+        <div class="links">
+            <div>
+                <a href="https://hongchenwusdnu.github.io/bookstore/job4.html" class="red">查看往期活动照片</a>
+                <a href="job3.html" class="blue">在线咨询活动详情</a>
+            </div>
+        </div>
+        
+        <!-- 底部公告区 -->
+        <div class="notice">
+            <p>公告：本周六晨光阅读会将于早上6:30在中央公园举行<br>请各位成员准时参加，带上自己喜欢的书籍</p>
+            <p>公告：下月我们将举办"夏日阅读马拉松"活动<br>连续阅读6小时，挑战自我，赢取精美图书奖品</p>
+            <p>公告：新会员招募中！<br>欢迎热爱阅读的朋友加入我们，共同分享阅读的快乐</p>
+        </div>
+    </div>
+</body>
+</html>
